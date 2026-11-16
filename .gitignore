@@ -1,7 +1,15 @@
+# macOS and editor files
 .DS_Store
-code/trace
-code/src/torch_compile_debug
+*.swp
+*~
+.obsidian/
 
-# Obsidian 自动生成的默认 vault 内容（无书稿）
-pytorch inductor book/
-.obsidian
+# Python caches and experiment outputs
+__pycache__/
+*.pyc
+log/
+
+# Compiler traces and local notes
+compilers/code/trace/
+compilers/code/src/torch_compile_debug/
+compilers/pytorch inductor book/

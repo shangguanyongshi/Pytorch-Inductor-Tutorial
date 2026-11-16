@@ -1,0 +1,250 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="936pt" height="576pt" viewBox="0 0 936 576" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-11T01:57:02.766640</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 576 
+L 936 576 
+L 936 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 26.620069 148.1184 
+L 235.444983 148.1184 
+Q 236.710588 148.1184 236.710588 146.92 
+L 236.710588 84.004 
+Q 236.710588 82.8056 235.444983 82.8056 
+L 26.620069 82.8056 
+Q 25.354464 82.8056 25.354464 84.004 
+L 25.354464 146.92 
+Q 25.354464 148.1184 26.620069 148.1184 
+z
+" clip-path="url(#p736b3283e4)" style="fill: #f2f7fd; stroke: #7794a5; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 273.413149 148.1184 
+L 906.215917 148.1184 
+Q 907.481522 148.1184 907.481522 146.92 
+L 907.481522 84.004 
+Q 907.481522 82.8056 906.215917 82.8056 
+L 273.413149 82.8056 
+Q 272.147543 82.8056 272.147543 84.004 
+L 272.147543 146.92 
+Q 272.147543 148.1184 273.413149 148.1184 
+z
+" clip-path="url(#p736b3283e4)" style="fill: #f7f6f2; stroke: #7794a5; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 26.620069 229.0104 
+L 235.444983 229.0104 
+Q 236.710588 229.0104 236.710588 227.812 
+L 236.710588 164.896 
+Q 236.710588 163.6976 235.444983 163.6976 
+L 26.620069 163.6976 
+Q 25.354464 163.6976 25.354464 164.896 
+L 25.354464 227.812 
+Q 25.354464 229.0104 26.620069 229.0104 
+z
+" clip-path="url(#p736b3283e4)" style="fill: #f2f7fd; stroke: #7794a5; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 273.413149 229.0104 
+L 906.215917 229.0104 
+Q 907.481522 229.0104 907.481522 227.812 
+L 907.481522 164.896 
+Q 907.481522 163.6976 906.215917 163.6976 
+L 273.413149 163.6976 
+Q 272.147543 163.6976 272.147543 164.896 
+L 272.147543 227.812 
+Q 272.147543 229.0104 273.413149 229.0104 
+z
+" clip-path="url(#p736b3283e4)" style="fill: #f7f6f2; stroke: #7794a5; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 26.620069 309.9024 
+L 235.444983 309.9024 
+Q 236.710588 309.9024 236.710588 308.704 
+L 236.710588 245.788 
+Q 236.710588 244.5896 235.444983 244.5896 
+L 26.620069 244.5896 
+Q 25.354464 244.5896 25.354464 245.788 
+L 25.354464 308.704 
+Q 25.354464 309.9024 26.620069 309.9024 
+z
+" clip-path="url(#p736b3283e4)" style="fill: #f2f7fd; stroke: #7794a5; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 273.413149 309.9024 
+L 906.215917 309.9024 
+Q 907.481522 309.9024 907.481522 308.704 
+L 907.481522 245.788 
+Q 907.481522 244.5896 906.215917 244.5896 
+L 273.413149 244.5896 
+Q 272.147543 244.5896 272.147543 245.788 
+L 272.147543 308.704 
+Q 272.147543 309.9024 273.413149 309.9024 
+z
+" clip-path="url(#p736b3283e4)" style="fill: #f7f6f2; stroke: #7794a5; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 26.620069 390.7944 
+L 235.444983 390.7944 
+Q 236.710588 390.7944 236.710588 389.596 
+L 236.710588 326.68 
+Q 236.710588 325.4816 235.444983 325.4816 
+L 26.620069 325.4816 
+Q 25.354464 325.4816 25.354464 326.68 
+L 25.354464 389.596 
+Q 25.354464 390.7944 26.620069 390.7944 
+z
+" clip-path="url(#p736b3283e4)" style="fill: #f2f7fd; stroke: #7794a5; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 273.413149 390.7944 
+L 906.215917 390.7944 
+Q 907.481522 390.7944 907.481522 389.596 
+L 907.481522 326.68 
+Q 907.481522 325.4816 906.215917 325.4816 
+L 273.413149 325.4816 
+Q 272.147543 325.4816 272.147543 326.68 
+L 272.147543 389.596 
+Q 272.147543 390.7944 273.413149 390.7944 
+z
+" clip-path="url(#p736b3283e4)" style="fill: #f7f6f2; stroke: #7794a5; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 26.620069 471.6864 
+L 235.444983 471.6864 
+Q 236.710588 471.6864 236.710588 470.488 
+L 236.710588 407.572 
+Q 236.710588 406.3736 235.444983 406.3736 
+L 26.620069 406.3736 
+Q 25.354464 406.3736 25.354464 407.572 
+L 25.354464 470.488 
+Q 25.354464 471.6864 26.620069 471.6864 
+z
+" clip-path="url(#p736b3283e4)" style="fill: #f2f7fd; stroke: #7794a5; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 273.413149 471.6864 
+L 906.215917 471.6864 
+Q 907.481522 471.6864 907.481522 470.488 
+L 907.481522 407.572 
+Q 907.481522 406.3736 906.215917 406.3736 
+L 273.413149 406.3736 
+Q 272.147543 406.3736 272.147543 407.572 
+L 272.147543 470.488 
+Q 272.147543 471.6864 273.413149 471.6864 
+z
+" clip-path="url(#p736b3283e4)" style="fill: #f7f6f2; stroke: #7794a5; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 11px; font-family: 'Noto Sans CJK SC', 'DejaVu Sans'; text-anchor: middle" x="131.032526" y="119.493328" transform="rotate(-0 131.032526 119.493328)">GPT-2 124M</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 11px; font-family: 'Noto Sans CJK SC', 'DejaVu Sans'; text-anchor: middle" x="589.814533" y="119.075672" transform="rotate(-0 589.814533 119.075672)">绑定一表：38,597,376参数，占绑定模型31.0%</text>
+   </g>
+   <g id="patch_12">
+    <path d="M 240.605817 115.462 
+Q 254.426942 115.462 267.130032 115.462 
+" style="fill: none; stroke: #52514e; stroke-linecap: round"/>
+    <path d="M 263.130032 113.462 
+L 267.130032 115.462 
+L 263.130032 117.462 
+" style="fill: none; stroke: #52514e; stroke-linecap: round"/>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 11px; font-family: 'Noto Sans CJK SC', 'DejaVu Sans'; text-anchor: middle" x="131.032526" y="199.7365" transform="rotate(-0 131.032526 199.7365)">LLaMA1/2 7B</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 11px; font-family: 'Noto Sans CJK SC', 'DejaVu Sans'; text-anchor: middle" x="589.814533" y="199.967672" transform="rotate(-0 589.814533 199.967672)">两表独立：262,144,000参数，占未绑定模型3.89%</text>
+   </g>
+   <g id="patch_13">
+    <path d="M 240.605817 196.354 
+Q 254.426942 196.354 267.130032 196.354 
+" style="fill: none; stroke: #52514e; stroke-linecap: round"/>
+    <path d="M 263.130032 194.354 
+L 267.130032 196.354 
+L 263.130032 198.354 
+" style="fill: none; stroke: #52514e; stroke-linecap: round"/>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 11px; font-family: 'Noto Sans CJK SC', 'DejaVu Sans'; text-anchor: middle" x="131.032526" y="281.552328" transform="rotate(-0 131.032526 281.552328)">Llama3 8B</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 11px; font-family: 'Noto Sans CJK SC', 'DejaVu Sans'; text-anchor: middle" x="589.814533" y="280.859672" transform="rotate(-0 589.814533 280.859672)">两表独立：1,050,673,152参数，占未绑定模型13.1%</text>
+   </g>
+   <g id="patch_14">
+    <path d="M 240.605817 277.246 
+Q 254.426942 277.246 267.130032 277.246 
+" style="fill: none; stroke: #52514e; stroke-linecap: round"/>
+    <path d="M 263.130032 275.246 
+L 267.130032 277.246 
+L 263.130032 279.246 
+" style="fill: none; stroke: #52514e; stroke-linecap: round"/>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 11px; font-family: 'Noto Sans CJK SC', 'DejaVu Sans'; text-anchor: middle" x="131.032526" y="362.444328" transform="rotate(-0 131.032526 362.444328)">Llama3.2 1B</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 11px; font-family: 'Noto Sans CJK SC', 'DejaVu Sans'; text-anchor: middle" x="589.814533" y="361.751672" transform="rotate(-0 589.814533 361.751672)">绑定一表：262,668,288参数，占绑定模型21.3%</text>
+   </g>
+   <g id="patch_15">
+    <path d="M 240.605817 358.138 
+Q 254.426942 358.138 267.130032 358.138 
+" style="fill: none; stroke: #52514e; stroke-linecap: round"/>
+    <path d="M 263.130032 356.138 
+L 267.130032 358.138 
+L 263.130032 360.138 
+" style="fill: none; stroke: #52514e; stroke-linecap: round"/>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 11px; font-family: 'Noto Sans CJK SC', 'DejaVu Sans'; text-anchor: middle" x="131.032526" y="443.1825" transform="rotate(-0 131.032526 443.1825)">读法</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 11px; font-family: 'Noto Sans CJK SC', 'DejaVu Sans'; text-anchor: middle" x="589.814533" y="442.792344" transform="rotate(-0 589.814533 442.792344)">解绑新增Vd；两表总量为2Vd。参数占比不能证明唯一决策动机。</text>
+   </g>
+   <g id="patch_16">
+    <path d="M 240.605817 439.03 
+Q 254.426942 439.03 267.130032 439.03 
+" style="fill: none; stroke: #52514e; stroke-linecap: round"/>
+    <path d="M 263.130032 437.03 
+L 267.130032 439.03 
+L 263.130032 441.03 
+" style="fill: none; stroke: #52514e; stroke-linecap: round"/>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 19px; font-family: 'Noto Sans CJK SC', 'DejaVu Sans'; text-anchor: middle" x="468" y="39.04" transform="rotate(-0 468 39.04)">词表共享：四个配置案例，两次状态切换</text>
+   </g>
+  </g>
+  <g id="text_12">
+   <text style="font-size: 10px; font-family: 'Noto Sans CJK SC', 'DejaVu Sans'; text-anchor: start" x="37.44" y="564.48" transform="rotate(-0 37.44 564.48)">依据本章表5.1的配置与参数算术。模型来自不同团队/规格，行次不代表同一个团队的决策过程。</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p736b3283e4">
+   <rect x="10.8" y="57.04" width="914.4" height="479.36"/>
+  </clipPath>
+ </defs>
+</svg>

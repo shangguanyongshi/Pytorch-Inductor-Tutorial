@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="792pt" height="396pt" viewBox="0 0 792 396" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-10T05:07:12.064756</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 396
+L 792 396
+L 792 0
+L 0 0
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="table_1">
+    <g id="patch_2">
+     <path d="M 11.88 115.8096
+L 157.8456 115.8096
+L 157.8456 73.4448
+L 11.88 73.4448
+z
+" style="fill: #edf1f4; stroke: #a3b8c4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_1">
+     <text style="font-size: 10px; font-family: 'Noto Sans CJK SC'; text-anchor: middle" x="84.8628" y="98.4272" transform="rotate(-0 84.8628 98.4272)">环节</text>
+    </g>
+    <g id="patch_3">
+     <path d="M 157.8456 115.8096
+L 780.12 115.8096
+L 780.12 73.4448
+L 157.8456 73.4448
+z
+" style="fill: #dff0eb; stroke: #a3b8c4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_2">
+     <text style="font-size: 10px; font-family: 'Noto Sans CJK SC'; text-anchor: middle" x="468.9828" y="98.4272" transform="rotate(-0 468.9828 98.4272)">协议</text>
+    </g>
+    <g id="patch_4">
+     <path d="M 11.88 158.1744
+L 157.8456 158.1744
+L 157.8456 115.8096
+L 11.88 115.8096
+z
+" style="fill: #edf1f4; stroke: #a3b8c4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_3">
+     <text style="font-size: 10px; font-family: 'Noto Sans CJK SC'; text-anchor: start" x="26.47656" y="140.792" transform="rotate(-0 26.47656 140.792)">来源位置分片</text>
+    </g>
+    <g id="patch_5">
+     <path d="M 157.8456 158.1744
+L 780.12 158.1744
+L 780.12 115.8096
+L 157.8456 115.8096
+z
+" style="fill: #dff0eb; stroke: #a3b8c4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_4">
+     <text style="font-size: 10px; font-family: 'Noto Sans CJK SC'; text-anchor: start" x="220.07304" y="140.442" transform="rotate(-0 220.07304 140.442)">前6000篇用于分词器；后续LM段历史记录232,920篇</text>
+    </g>
+    <g id="patch_6">
+     <path d="M 11.88 200.5392
+L 157.8456 200.5392
+L 157.8456 158.1744
+L 11.88 158.1744
+z
+" style="fill: #edf1f4; stroke: #a3b8c4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_5">
+     <text style="font-size: 10px; font-family: 'Noto Sans CJK SC'; text-anchor: start" x="26.47656" y="183.1568" transform="rotate(-0 26.47656 183.1568)">SP-8k编码</text>
+    </g>
+    <g id="patch_7">
+     <path d="M 157.8456 200.5392
+L 780.12 200.5392
+L 780.12 158.1744
+L 157.8456 158.1744
+z
+" style="fill: #dff0eb; stroke: #a3b8c4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_6">
+     <text style="font-size: 10px; font-family: 'Noto Sans CJK SC'; text-anchor: start" x="220.07304" y="182.952112" transform="rotate(-0 220.07304 182.952112)">LM文档＋每篇EOS → 约307M token流；族与iso共用SP评估池</text>
+    </g>
+    <g id="patch_8">
+     <path d="M 11.88 242.904
+L 157.8456 242.904
+L 157.8456 200.5392
+L 11.88 200.5392
+z
+" style="fill: #edf1f4; stroke: #a3b8c4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_7">
+     <text style="font-size: 10px; font-family: 'Noto Sans CJK SC'; text-anchor: start" x="26.47656" y="225.5216" transform="rotate(-0 26.47656 225.5216)">GPT-2编码</text>
+    </g>
+    <g id="patch_9">
+     <path d="M 157.8456 242.904
+L 780.12 242.904
+L 780.12 200.5392
+L 157.8456 200.5392
+z
+" style="fill: #dff0eb; stroke: #a3b8c4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_8">
+     <text style="font-size: 10px; font-family: 'Noto Sans CJK SC'; text-anchor: start" x="220.07304" y="225.316913" transform="rotate(-0 220.07304 225.316913)">同一LM文档＋每篇EOT → 截取60M；前约50M训练，尾0.6M评估</text>
+    </g>
+    <g id="patch_10">
+     <path d="M 11.88 285.2688
+L 157.8456 285.2688
+L 157.8456 242.904
+L 11.88 242.904
+z
+" style="fill: #edf1f4; stroke: #a3b8c4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_9">
+     <text style="font-size: 10px; font-family: 'Noto Sans CJK SC'; text-anchor: start" x="26.47656" y="267.8864" transform="rotate(-0 26.47656 267.8864)">块化与标签</text>
+    </g>
+    <g id="patch_11">
+     <path d="M 157.8456 285.2688
+L 780.12 285.2688
+L 780.12 242.904
+L 157.8456 242.904
+z
+" style="fill: #dff0eb; stroke: #a3b8c4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_10">
+     <text style="font-size: 10px; font-family: 'Noto Sans CJK SC'; text-anchor: start" x="220.07304" y="267.681713" transform="rotate(-0 220.07304 267.681713)">内容块为256 token；训练输入＋右移标签需257位置；EOS不重置注意力</text>
+    </g>
+    <g id="patch_12">
+     <path d="M 11.88 327.6336
+L 157.8456 327.6336
+L 157.8456 285.2688
+L 11.88 285.2688
+z
+" style="fill: #edf1f4; stroke: #a3b8c4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_11">
+     <text style="font-size: 10px; font-family: 'Noto Sans CJK SC'; text-anchor: start" x="26.47656" y="310.2512" transform="rotate(-0 26.47656 310.2512)">评估与单位</text>
+    </g>
+    <g id="patch_13">
+     <path d="M 157.8456 327.6336
+L 780.12 327.6336
+L 780.12 285.2688
+L 157.8456 285.2688
+z
+" style="fill: #dff0eb; stroke: #a3b8c4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_12">
+     <text style="font-size: 10px; font-family: 'Noto Sans CJK SC'; text-anchor: start" x="220.07304" y="310.046512" transform="rotate(-0 220.07304 310.046512)">49批×32条×256目标位置；两个词表各自取窗，字节分母另行核对</text>
+    </g>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 9px; font-family: 'Noto Sans CJK SC'" transform="translate(11.88 360.3684)">历史文件账：LM JSONL为1,173,951,560字节；“1.15GB档”的获取阈值实际按字符数累计。</text>
+    <text style="font-size: 9px; font-family: 'Noto Sans CJK SC'" transform="translate(11.88 369.9984)">来源位置分离不证明内容去重；SP与GPT-2的边界ID和评估池不同。</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 15px; font-family: 'Noto Sans CJK SC'; text-anchor: middle" x="396" y="25.08" transform="rotate(-0 396 25.08)">11.1 同一文档来源，两套编码与各自的训练／评估范围</text>
+   </g>
+  </g>
+ </g>
+</svg>
