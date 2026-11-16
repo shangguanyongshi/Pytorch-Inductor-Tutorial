@@ -1,5 +1,7 @@
 # 第13章实验入口
 
+[← AI Infra 一本通](../../../../README.md) · [推理与 vLLM 系列](../../../README.md) · [上一级目录](../../README.md)
+
 所有脚本都从写作工作区根目录运行。涉及NPU实验时，先检查 `npu-smi info` 与 `npu-smi info -t topo`，选择当前空闲卡，再设置升序的 `ASCEND_RT_VISIBLE_DEVICES`，最后 `source ./env.sh`。纯CPU算法走查不需要空闲NPU。书仓中的 `code/ch13/` 是这些脚本的快照；在独立书仓使用时自行准备正文列出的环境，并相应缩短脚本路径。脚本不安装或升级推理组件。
 
 固定模型为 `deepseek-ai/DeepSeek-V2-Lite`，revision `604d5664dddd88a0433dbae533b7fe9472482de0`。模型下载命令见正文 §13.14.3。以下 `$MODEL_PATH` 指向该快照目录。每次测量使用新的 `--out-name`，结果写入工作目录下的 `log/book6-ch13/`。

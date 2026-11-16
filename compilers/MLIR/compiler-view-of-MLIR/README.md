@@ -1,5 +1,7 @@
 # 以编译器视角理解 MLIR：一本关于 MLIR 工作机制的教材
 
+[← AI Infra 一本通](../../../README.md) · [AI 编译器系列](../../README.md) · [上一级目录](../README.md)
+
 > **本书的定位**　这是一写给研究生与编译器工程师的教材，以**编译器学科**为镜头，系统讲解 MLIR 的工作机制。我们不把 MLIR 当作一套 API 来罗列，而是把它当作编译器学科谱系中的一个成员来审视——它回答了哪些经典问题、用了什么新抽象、相比 LLVM/GCC/Sea of Nodes 做了哪些取舍。
 >
 > **作者视角**　本书以大学编译器教授写教科书的口吻行文：先立论（这在编译器学科里是什么问题、前人怎么做的），后展开（MLIR 的抽象与实现）；原理与源码来回穿梭，而非"先一大段理论、再一大段代码"。
@@ -68,20 +70,20 @@
 
 | 章 | 标题 | 编译原理切入 | 核心机制 |
 |---|---|---|---|
-| Ch0 | MLIR 在编译器学科中的位置 | IR 表示三派（AST/三地址码/图IR）；可扩展 IR 哲学 | 五大基本概念、SSA 直觉 |
-| Ch1 | MLIRContext：对象的所有权与唯一化 | 符号表/类型表传统；hash-consing | pImpl、StorageUniquer、dialect 加载 |
-| Ch2 | Operation：一切皆操作及其部件语义 | IR 表示理论；一切皆操作 | Operation 部件语义、Operand vs Attribute 分野 |
-| Ch3 | Block、Region 与控制流结构 | CFG 与基本块；φ 节点 | Block argument 取代 φ、Region 结构化作用域 |
-| Ch4 | def-use chain：从数据流分析到 use-list 实现 | 数据流分析；def-use chain 物理实现 | use-list、`back` 指针、insertInto/removeFromCurrent |
-| Ch5 | 遍历 IR | 数据流分析迭代算法 | walk、predecessor、变更契约 |
-| Ch6 | 从 AST 到 IR | 前端语义分析→IR 构造 | OpBuilder、两类挂接、OperationState |
-| Ch7 | Operation::create 与尾分配 | 声明式 IR 定义（.td→.inc） | 三段式构建管线、尾分配内存模型 |
-| Ch8 | use-def 链如何自动形成 | SSA 不变量的自动维护 | OpOperand 构造即入链 |
-| Ch9 | matchAndRewrite | 项重写系统、图重写 | OpRewritePattern、两个继承家族 |
-| Ch10 | RAUW 与 erase | SSA 不变量维护 | RAUW 三原子动作、erase 安全、DCE |
-| Ch11 | 驱动、工作表与监听者 | 不动点与单调框架 | worklist、listener、终止性 |
-| Ch12 | type 的 parse/print 往返 | 词法/语法/语义分析分层 | parse 作为反序列化器 |
-| Ch13 | BufferCastOpFold 闭环 | 端到端优化 pass | walk→match→RAUW→erase 全链路 |
+| Ch0 | [MLIR 在编译器学科中的位置](00-MLIR在编译器学科中的位置.md) | IR 表示三派（AST/三地址码/图IR）；可扩展 IR 哲学 | 五大基本概念、SSA 直觉 |
+| Ch1 | [MLIRContext：对象的所有权与唯一化](01-MLIRContext-对象的所有权与唯一化.md) | 符号表/类型表传统；hash-consing | pImpl、StorageUniquer、dialect 加载 |
+| Ch2 | [Operation：一切皆操作及其部件语义](02-Operation-一切皆操作及其部件语义.md) | IR 表示理论；一切皆操作 | Operation 部件语义、Operand vs Attribute 分野 |
+| Ch3 | [Block、Region 与控制流结构](03-Block-Region与控制流结构.md) | CFG 与基本块；φ 节点 | Block argument 取代 φ、Region 结构化作用域 |
+| Ch4 | [def-use chain：从数据流分析到 use-list 实现](04-def-use-chain-从数据流分析到use-list实现.md) | 数据流分析；def-use chain 物理实现 | use-list、`back` 指针、insertInto/removeFromCurrent |
+| Ch5 | [遍历 IR](05-遍历IR-walk-predecessor与变更契约.md) | 数据流分析迭代算法 | walk、predecessor、变更契约 |
+| Ch6 | [从 AST 到 IR](06-从AST到IR-OpBuilder与两类挂接.md) | 前端语义分析→IR 构造 | OpBuilder、两类挂接、OperationState |
+| Ch7 | [Operation::create 与尾分配](07-Operation-create的完整路径与尾分配.md) | 声明式 IR 定义（.td→.inc） | 三段式构建管线、尾分配内存模型 |
+| Ch8 | [use-def 链如何自动形成](08-use-def链如何自动形成.md) | SSA 不变量的自动维护 | OpOperand 构造即入链 |
+| Ch9 | [matchAndRewrite](09-matchAndRewrite-图重写范式与全生命周期.md) | 项重写系统、图重写 | OpRewritePattern、两个继承家族 |
+| Ch10 | [RAUW 与 erase](10-replaceOp-RAUW与erase-重写的原子动作.md) | SSA 不变量维护 | RAUW 三原子动作、erase 安全、DCE |
+| Ch11 | [驱动、工作表与监听者](11-驱动-工作表与监听者.md) | 不动点与单调框架 | worklist、listener、终止性 |
+| Ch12 | [type 的 parse/print 往返](12-专题-type的parse-print往返.md) | 词法/语法/语义分析分层 | parse 作为反序列化器 |
+| Ch13 | [BufferCastOpFold 闭环](13-综合-BufferCastOpFold闭环.md) | 端到端优化 pass | walk→match→RAUW→erase 全链路 |
 
 ---
 
@@ -97,8 +99,9 @@
 
 ## 源码约定
 
-- 本书所有源码引用基于 **LLVM 19.1.7**，位于 `MLIR-Tutorial/third_party/llvm-project/mlir/`。
-- 引用形式为可点击的相对链接：[`Operation.h:84`](../MLIR-Tutorial/third_party/llvm-project/mlir/include/mlir/IR/Operation.h#L84)。
+- 本书所有源码引用基于 **LLVM 19.1.7**，原写作工作区路径为 `MLIR-Tutorial/third_party/llvm-project/mlir/`，该源码树未随书收录。
+- 本页提供官方固定版本入口：[`Operation.h:84`](https://github.com/llvm/llvm-project/blob/llvmorg-19.1.7/mlir/include/mlir/IR/Operation.h#L84)。
+- 正文中的原工作区相对链接保持原样；阅读前请查看[源码与实验资源说明](../../../docs/compiler-source-resources.md)。
 - 代码块标注语言（`cpp`/`mlir`/`text`/`tablegen`），不使用裸代码块。
 - 图示一律用 ASCII，不引入外部图片。
 
@@ -110,7 +113,7 @@
 
 ## 本书与原文素材的对照
 
-本书由 `docs/` 下若干篇学习笔记（"知识碎片"）系统化重构而成。原文保留不动，作为素材；本书的每一章都在章末"原文对照"小节标注其素材来源，便于读者回查原文。
+本书由[原文素材目录](../素材/)中的若干篇学习笔记（"知识碎片"）系统化重构而成。原文保留不动，作为素材；本书的每一章都在章末"原文对照"小节标注其素材来源，便于读者回查原文。
 
 | 本书章节 | 主要原文素材 |
 |---|---|

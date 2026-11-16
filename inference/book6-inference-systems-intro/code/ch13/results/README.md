@@ -1,5 +1,7 @@
 # 第13章随书实测记录
 
+[← AI Infra 一本通](../../../../../README.md) · [推理与 vLLM 系列](../../../../README.md) · [上一级目录](../README.md)
+
 本目录保存2026-10-30在单机8张Atlas 910B2上生成的小型结果，运行栈vLLM 0.27.1＋vllm-ascend 0.27.1rc1。没有将理论值填入测量字段。
 
 - `environment.json`、`deepseek-v2-lite-config.json`、`model-revision.json`、`hardware.txt`、`topology.txt`：版本、固定模型配置及启动前设备盘点。

@@ -1,5 +1,7 @@
 # 规模与效率：MoE、MLA与数值表示
 
+[← AI Infra 一本通](../../README.md) · [模型系列](../README.md) · [上一册：Book3](../book3-modern-open-source-skeleton/README.md) · [下一册：Book5](../book5-frontier-hybrid-architectures/README.md)
+
 从LLaMA式模型出发，逐项改变前馈的执行方式、注意力状态、数值表示和训练目标，比较每次改造的收益与代价。
 
 ## 目录

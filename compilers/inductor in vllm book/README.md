@@ -1,5 +1,7 @@
 # 《vLLM 中的 Inductor》— 面向 Inductor 开发者的 vLLM 编译栈全景教材
 
+[← AI Infra 一本通](../../README.md) · [AI 编译器系列](../README.md)
+
 > 返回：[← PyTorch 编译器技术栈总览](../README.md)
 >
 > **读者契约**:假设你懂 dynamo / AOTAutograd / Inductor 流水线、做过简单的 Inductor 开发;**不假设任何 vLLM 知识**(第 2 章兜底)。
@@ -72,3 +74,7 @@
 *状态图例:⏳ 未写 · ✍️ 草稿 · 🔍 审校中 · ✅ 已写并审校 · 🏁 终审定稿*
 
 **进度**:15/15 章 + 前言 + 附录 A/B/C 均已通过逐锚点事实审校与全书一致性终审,定稿。
+
+## 延伸阅读：推理系统与源码
+
+需要补齐引擎背景时，可阅读 [Book6 · 推理系统原理](../../inference/book6-inference-systems-intro/README.md)、[Book7 · vLLM V1 架构](../../inference/book7-vllm-v1-architecture/README.md)与 [Book8 · vLLM V1 源码](../../inference/book8-vllm-v1-source-code/README.md)。本书使用 vLLM v0.27.1，Book7、Book8 使用 v0.30.0；跨书比较时请对齐版本。

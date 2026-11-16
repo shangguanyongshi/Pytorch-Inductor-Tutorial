@@ -1,9 +1,9 @@
 # PyTorch Inductor 核心类剖析
 
+[← AI Infra 一本通](../../../README.md) · [AI 编译器系列](../../README.md) · [上一级目录](../README.md)
+
 > *Core Classes Analysis — A Deep Dive into Inductor's Class Hierarchy and Design*
 >
-> 返回：[← Inductor 教程导航](../README.md)
-
 ## 关于本系列
 
 本系列从**面向对象设计**的视角切入 PyTorch Inductor，以类继承树为核心线索，逐一剖析每个关键类的设计动机、接口语义和协作方式。与 [compiler_view_tutorial](../compiler_view_tutorial/) 的编译器理论视角不同，本系列更贴近源码，侧重于回答"这个类为什么这样设计"和"这些类如何协同工作"。

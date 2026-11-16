@@ -1,5 +1,7 @@
 # Triton 高层导论
 
+[← AI Infra 一本通](../../../README.md) · [AI 编译器系列](../../README.md) · [上一级目录](../README.md)
+
 > 面向 Triton 初学者的高层全景介绍，从 kernel 全生命周期、编译器架构到 Dialect 与 Pass Pipeline，建立 Triton 编译器的整体认知。
 
 ## 定位

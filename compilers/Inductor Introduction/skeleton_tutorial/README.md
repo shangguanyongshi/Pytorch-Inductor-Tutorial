@@ -1,5 +1,7 @@
 # Inductor 编译阶段骨架分析
 
+[← AI Infra 一本通](../../../README.md) · [AI 编译器系列](../../README.md) · [上一级目录](../README.md)
+
 > 返回：[← Inductor 教程导航](../README.md)
 >
 > 按 Inductor 编译管线的主要阶段逐步拆解，聚焦每个阶段的输入输出与核心逻辑。适合快速了解编译管线的各阶段边界和数据流转。

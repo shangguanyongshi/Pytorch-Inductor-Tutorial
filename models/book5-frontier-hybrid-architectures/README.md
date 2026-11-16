@@ -1,5 +1,7 @@
 # 前沿混合架构：稀疏读取、固定状态与长上下文
 
+[← AI Infra 一本通](../../README.md) · [模型系列](../README.md) · [上一册：Book4](../book4-scale-and-efficiency/README.md) · [下一册：Book6](../../inference/book6-inference-systems-intro/README.md)
+
 沿Transformer蓝本继续改造注意力：从窗口、可学习稀疏到GDN与KDA，再将状态更新、全局检索、前馈和位置机制放到完整模型中考察。保留论文比较、参数计算和教学实践，解释每次改动的原因、收益和代价。
 
 读者具备本科线代、高数、概率及前四册知识即可；无需先完成前册的长训练。数学单元开头先说明结论与模型意义，再进入推导。第5章为完整的线性注意力与GDN长章。

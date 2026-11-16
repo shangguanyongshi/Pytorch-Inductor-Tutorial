@@ -1,9 +1,9 @@
 # PyTorch Inductor：从编译器设计视角的系统性分析
 
+[← AI Infra 一本通](../../../README.md) · [AI 编译器系列](../../README.md) · [上一级目录](../README.md)
+
 > *An Architect's Guide to PyTorch Inductor — A Compiler Design Perspective*
 >
-> 返回：[← Inductor 教程导航](../README.md)
-
 ## 关于本书
 
 本书面向有一定编程基础但编译器知识有限的计算机本科生，从编译器设计的经典视角系统性分析 PyTorch Inductor 的架构与实现。全书以 *Engineering a Compiler* (Keith D. Cooper & Linda Torczon) 的编译器设计流程为骨架，将 Inductor 的各个模块映射到编译器的经典阶段。

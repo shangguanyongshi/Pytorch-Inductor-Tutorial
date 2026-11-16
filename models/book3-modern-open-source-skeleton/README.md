@@ -1,5 +1,7 @@
 # 现代开源骨架：从GPT式蓝本到LLaMA组件
 
+[← AI Infra 一本通](../../README.md) · [模型系列](../README.md) · [上一册：Book2](../book2-pretraining-revolution/README.md) · [下一册：Book4](../book4-scale-and-efficiency/README.md)
+
 沿归一化、门控前馈、旋转位置、词表与KV头组织逐项改造模型，理解公式、接口、代价与证据边界。读者应掌握Book1的Transformer计算及Book2的预训练目标和预算分析，完成长训练不是先修要求。
 
 ## 阅读路线

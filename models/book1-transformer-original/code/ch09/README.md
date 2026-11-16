@@ -1,5 +1,7 @@
 # Book1 ch9 从零实现与小型翻译实验（完整教学项目）
 
+[← AI Infra 一本通](../../../../README.md) · [模型系列](../../../README.md) · [上一级目录](../../README.md)
+
 第 9 章配套代码：手写 mini 原版 Transformer（保留论文主要结构，缩小配置并注明实现选择）在 Multi30K en→de 上完整执行一遍
 2017 年的工作流——数据管道 → 整机训练 → GRU 双 baseline → beam 解码评测 → 外推实测。
 

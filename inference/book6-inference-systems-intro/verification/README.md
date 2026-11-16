@@ -1,5 +1,7 @@
 # 随书核验说明
 
+[← AI Infra 一本通](../../../README.md) · [推理与 vLLM 系列](../../README.md) · [上一级目录](../README.md)
+
 本次重写只运行CPU纸面算例，没有NPU模型实测。以下脚本只需Python标准库；输出在本目录results中。
 
 ```bash

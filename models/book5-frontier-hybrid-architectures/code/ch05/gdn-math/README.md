@@ -1,5 +1,7 @@
 # GDN 数学练习
 
+[← AI Infra 一本通](../../../../../README.md) · [模型系列](../../../../README.md) · [上一级目录](../../README.md)
+
 `gdn_math.py` 采用正文键行、值列约定。recurrent 返回逐步输出、末状态与轨迹；block 返回一个块的 A/U/W/R 等中间量；chunkwise 负责块间交接。
 
 从书目录运行：

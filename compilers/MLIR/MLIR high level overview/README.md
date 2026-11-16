@@ -1,5 +1,7 @@
 # MLIR 高层概述
 
+[← AI Infra 一本通](../../../README.md) · [AI 编译器系列](../../README.md) · [上一级目录](../README.md)
+
 > 返回：[← MLIR 教程导航](../README.md)
 >
 > 由 MLIR/SPIR-V 核心开发者 **Lei Zhang** 撰写的系列博客，从编译器与中间表示的演进历史出发，逐步深入到 MLIR 代码生成相关的核心 Dialect 体系和变换流程。

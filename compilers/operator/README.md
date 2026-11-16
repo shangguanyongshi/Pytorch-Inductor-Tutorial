@@ -1,5 +1,7 @@
 # ATen 基础算子讲解书（给 inductor 开发者的培训教材）
 
+[← AI Infra 一本通](../../README.md) · [AI 编译器系列](../README.md)
+
 > 返回：[← PyTorch 编译器技术栈总览](../README.md)
 >
 > 这是一本面向**参与 torch-inductor（含 torch-npu `_inductor_new` 后端）开发人员**的基础算子功能手册。目标只有一个：**系统性、全面地理解 PyTorch 基础算子到底在做什么**——尤其是那些"看不出在干什么、为什么需要它"的**操作类算子**。
@@ -20,7 +22,7 @@ inductor 的工作是把一个 PyTorch 计算图（由 `aten.*` 算子组成）�
 ## 怎么读
 
 - **新手**：先读 [第 0 章 张量基底](00-tensor-substrate.md)（shape/stride/广播/类型提升 + 全书分类轴），再按章号顺序读。
-- **查某个算子**：跳到下方[附录 A 全 161 算子速查](#附录-a-core-aten-全-161-算子速查表)，找到它属于哪一章。
+- **查某个算子**：跳到下方[附录 A 全 161 算子速查](#core-aten-index)，找到它属于哪一章。
 - **inductor 开发者**：每章末尾有"inductor 视角"，附录 C 有归类速查（pointwise / reduction / template / fallback）。
 
 ---
@@ -34,7 +36,7 @@ inductor 的工作是把一个 PyTorch 计算图（由 `aten.*` 算子组成）�
 1. **"为什么没有 `silu`？"** —— `silu` 是复合算子，分解成 `sigmoid` + `mul`，两者都在第 1/6 章。`silu` 本身只在[附录 B](appendix-b-decompositions.md)给出分解式。
 2. **"`transpose`/`reshape`/`contiguous`/`to`/`zeros`/`linspace`/`eye` 呢？"** —— 这些也是复合算子（`transpose`→`permute`、`reshape`→`view`+`copy`、`contiguous`→`clone`、`to`→`_to_copy`、`zeros`/`linspace`/`eye`→`full`/`arange`）。本书主章节只讲它们分解**到**的那些基础算子；复合算子的分解式统一在附录 B。
 
-主章节**精选约 100 个最主流的** core 算子做讲解；其余约 60 个冷门算子（`fft_r2c`/`col2im`/`_local_scalar_dense`/`_pdist_forward`/3D 池化变体/`reflection_pad1d` 等）只在[附录 A](#附录-a-core-aten-全-161-算子速查表)一行带过。
+主章节**精选约 100 个最主流的** core 算子做讲解；其余约 60 个冷门算子（`fft_r2c`/`col2im`/`_local_scalar_dense`/`_pdist_forward`/3D 池化变体/`reflection_pad1d` 等）只在[附录 A](#core-aten-index)一行带过。
 
 ---
 
@@ -117,6 +119,8 @@ Inductor 视角（一行）　pointwise/reduction/template/fallback + 为什么
 ```
 
 ---
+
+<a id="core-aten-index"></a>
 
 ## 附录 A：Core ATen 全 161 算子速查表
 

@@ -1,5 +1,7 @@
 # MLIR Introduction——MLIR 编译器基础设施学习材料
 
+[← AI Infra 一本通](../../README.md) · [AI 编译器系列](../README.md)
+
 > 返回：[← PyTorch 编译器技术栈总览](../README.md)
 >
 > 本目录包含 MLIR 编译器基础设施的系统性学习资料。学习路线分为**两阶段**：先建立全景（编译器/IR 演进史、Dialect 体系、变换管线），再深入机制（以编译器学科为镜头逐层拆解 MLIR 的工作机制）。
@@ -32,10 +34,10 @@
 
 | 章节 | 标题 | 核心内容 |
 |------|------|---------|
-| **第 1 章** | [编译器与中间表示: LLVM IR, SPIR-V, 以及 MLIR](MLIR%20high%20level%20overview/ch1-%E7%BC%96%E8%AF%91%E5%99%A8%E4%B8%8E%E4%B8%AD%E9%97%B4%E8%A1%A8%E7%A4%BA%3A%20LLVM%20IR%2C%20SPIR-V%2C%20%E4%BB%A5%E5%8F%8A%20MLIR.md) | 编译器与 IR 演进史：抽象与语义、正确与优化、LLVM IR 的解绑与模块化、SPIR-V 的标准化与兼容性、MLIR 的基础设施化与进一步解耦 |
-| **第 2 章** | [机器学习编译器代码生成相关 MLIR Dialect](MLIR%20high%20level%20overview/ch2-%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E7%BC%96%E8%AF%91%E5%99%A8%E4%BB%A3%E7%A0%81%E7%94%9F%E6%88%90%E7%9B%B8%E5%85%B3%20MLIR%20Dialect.md) | MLIR Dialect 体系全景：内嵌结构操作、类型系统、Dialect 作为建模粒度、Linalg/Vector/Tensor/Memref/SCF/CF 等核心 Dialect 的层次关系与协作方式 |
-| **第 3 章** | [MLIR Vector Dialect 以及 Patterns](MLIR%20high%20level%20overview/ch3-MLIR%20Vector%20Dialect%20%E4%BB%A5%E5%8F%8A%20Patterns.md) | Vector Dialect 深度剖析：三级操作分层（硬件无关/硬件相关/基础操作）、向量化→展开→Hoisting→递降的完整变换管线，含 matmul/conv 实例演练 |
-| **第 4 章** | [MLIR Linalg Dialect 以及 Patterns](MLIR%20high%20level%20overview/ch4-MLIR%20Linalg%20Dialect%20%E4%BB%A5%E5%8F%8A%20Patterns.md) | Linalg Dialect 设计详解：结构化 Op 的统一 IR 结构、分块(Tiling)→融合(Fusion)→分配(Distribution)→向量化(Vectorization)的变换体系 |
+| **第 1 章** | [编译器与中间表示: LLVM IR, SPIR-V, 以及 MLIR](MLIR%20high%20level%20overview/ch1-编译器与中间表示:%20LLVM%20IR,%20SPIR-V,%20以及%20MLIR.md) | 编译器与 IR 演进史：抽象与语义、正确与优化、LLVM IR 的解绑与模块化、SPIR-V 的标准化与兼容性、MLIR 的基础设施化与进一步解耦 |
+| **第 2 章** | [机器学习编译器代码生成相关 MLIR Dialect](MLIR%20high%20level%20overview/ch2-机器学习编译器代码生成相关%20MLIR%20Dialect.md) | MLIR Dialect 体系全景：内嵌结构操作、类型系统、Dialect 作为建模粒度、Linalg/Vector/Tensor/Memref/SCF/CF 等核心 Dialect 的层次关系与协作方式 |
+| **第 3 章** | [MLIR Vector Dialect 以及 Patterns](MLIR%20high%20level%20overview/ch3-MLIR%20Vector%20Dialect%20以及%20Patterns.md) | Vector Dialect 深度剖析：三级操作分层（硬件无关/硬件相关/基础操作）、向量化→展开→Hoisting→递降的完整变换管线，含 matmul/conv 实例演练 |
+| **第 4 章** | [MLIR Linalg Dialect 以及 Patterns](MLIR%20high%20level%20overview/ch4-MLIR%20Linalg%20Dialect%20以及%20Patterns.md) | Linalg Dialect 设计详解：结构化 Op 的统一 IR 结构、分块(Tiling)→融合(Fusion)→分配(Distribution)→向量化(Vectorization)的变换体系 |
 
 ### 教程特色
 
@@ -68,14 +70,14 @@
 
 | 想了解... | 直接读 |
 |-----------|--------|
-| 编译器/IR 为什么从 LLVM 演进到 MLIR | [第 1 章](MLIR%20high%20level%20overview/ch1-%E7%BC%96%E8%AF%91%E5%99%A8%E4%B8%8E%E4%B8%AD%E9%97%B4%E8%A1%A8%E7%A4%BA%3A%20LLVM%20IR%2C%20SPIR-V%2C%20%E4%BB%A5%E5%8F%8A%20MLIR.md) |
-| MLIR 的 Dialect 体系架构 | [第 2 章](MLIR%20high%20level%20overview/ch2-%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E7%BC%96%E8%AF%91%E5%99%A8%E4%BB%A3%E7%A0%81%E7%94%9F%E6%88%90%E7%9B%B8%E5%85%B3%20MLIR%20Dialect.md) |
-| Vector Dialect 三级操作分层 | [第 3 章](MLIR%20high%20level%20overview/ch3-MLIR%20Vector%20Dialect%20%E4%BB%A5%E5%8F%8A%20Patterns.md) |
-| Vector 完整变换管线 (matmul 实例) | [第 3 章 §变换](MLIR%20high%20level%20overview/ch3-MLIR%20Vector%20Dialect%20%E4%BB%A5%E5%8F%8A%20Patterns.md) |
-| Linalg Op 的统一 IR 结构 | [第 4 章 §设计考虑](MLIR%20high%20level%20overview/ch4-MLIR%20Linalg%20Dialect%20%E4%BB%A5%E5%8F%8A%20Patterns.md) |
-| Linalg 分块(Tiling)详解 | [第 4 章 §分块](MLIR%20high%20level%20overview/ch4-MLIR%20Linalg%20Dialect%20%E4%BB%A5%E5%8F%8A%20Patterns.md) |
-| Linalg 融合(Fusion)机制 | [第 4 章 §融合](MLIR%20high%20level%20overview/ch4-MLIR%20Linalg%20Dialect%20%E4%BB%A5%E5%8F%8A%20Patterns.md) |
-| 什么是渐进式递降(Progressive Lowering) | [第 1 章](MLIR%20high%20level%20overview/ch1-%E7%BC%96%E8%AF%91%E5%99%A8%E4%B8%8E%E4%B8%AD%E9%97%B4%E8%A1%A8%E7%A4%BA%3A%20LLVM%20IR%2C%20SPIR-V%2C%20%E4%BB%A5%E5%8F%8A%20MLIR.md) + [第 2 章](MLIR%20high%20level%20overview/ch2-%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E7%BC%96%E8%AF%91%E5%99%A8%E4%BB%A3%E7%A0%81%E7%94%9F%E6%88%90%E7%9B%B8%E5%85%B3%20MLIR%20Dialect.md) |
+| 编译器/IR 为什么从 LLVM 演进到 MLIR | [第 1 章](MLIR%20high%20level%20overview/ch1-编译器与中间表示:%20LLVM%20IR,%20SPIR-V,%20以及%20MLIR.md) |
+| MLIR 的 Dialect 体系架构 | [第 2 章](MLIR%20high%20level%20overview/ch2-机器学习编译器代码生成相关%20MLIR%20Dialect.md) |
+| Vector Dialect 三级操作分层 | [第 3 章](MLIR%20high%20level%20overview/ch3-MLIR%20Vector%20Dialect%20以及%20Patterns.md) |
+| Vector 完整变换管线 (matmul 实例) | [第 3 章 §变换](MLIR%20high%20level%20overview/ch3-MLIR%20Vector%20Dialect%20以及%20Patterns.md) |
+| Linalg Op 的统一 IR 结构 | [第 4 章 §设计考虑](MLIR%20high%20level%20overview/ch4-MLIR%20Linalg%20Dialect%20以及%20Patterns.md) |
+| Linalg 分块(Tiling)详解 | [第 4 章 §分块](MLIR%20high%20level%20overview/ch4-MLIR%20Linalg%20Dialect%20以及%20Patterns.md) |
+| Linalg 融合(Fusion)机制 | [第 4 章 §融合](MLIR%20high%20level%20overview/ch4-MLIR%20Linalg%20Dialect%20以及%20Patterns.md) |
+| 什么是渐进式递降(Progressive Lowering) | [第 1 章](MLIR%20high%20level%20overview/ch1-编译器与中间表示:%20LLVM%20IR,%20SPIR-V,%20以及%20MLIR.md) + [第 2 章](MLIR%20high%20level%20overview/ch2-机器学习编译器代码生成相关%20MLIR%20Dialect.md) |
 
 ---
 

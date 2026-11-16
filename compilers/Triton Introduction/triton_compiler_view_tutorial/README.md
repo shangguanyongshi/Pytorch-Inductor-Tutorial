@@ -1,6 +1,6 @@
 # Triton 编译器设计：从 DSL 到机器码
 
-> 返回：[← Triton 教程导航](../README.md)
+[← AI Infra 一本通](../../../README.md) · [AI 编译器系列](../../README.md) · [上一级目录](../README.md)
 
 ## 副标题：以编译器设计视角系统解构 Triton 编译架构
 

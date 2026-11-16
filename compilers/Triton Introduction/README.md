@@ -1,5 +1,7 @@
 # Triton Introduction——Triton 编译器学习材料
 
+[← AI Infra 一本通](../../README.md) · [AI 编译器系列](../README.md)
+
 > 返回：[← PyTorch 编译器技术栈总览](../README.md)
 >
 > 本目录包含从编译器设计视角系统学习 Triton 编译器的完整教程。
@@ -12,9 +14,9 @@
 
 | 章节 | 标题 | 核心内容 |
 |------|------|---------|
-| 第 1 章 | [Triton Kernel 全流程揭秘](High%20level%20Introduction%20of%20triton/chapter1.%20Triton-Kernel-%E5%85%A8%E6%B5%81%E7%A8%8B%E6%8F%AD%E7%A7%98-%E4%BB%8E%E7%BC%96%E8%AF%91%E5%88%B0%E8%BF%90%E8%A1%8C.md) | kernel 全生命周期：从 Python DSL 到 GPU 可执行文件 |
-| 第 2 章 | [Triton 编译器架构全景与多后端适配](High%20level%20Introduction%20of%20triton/chapter2.%20Triton-%E7%BC%96%E8%AF%91%E5%99%A8%E6%9E%B6%E6%9E%84%E5%85%A8%E6%99%AF%E4%B8%8E%E5%A4%9A%E5%90%8E%E7%AB%AF%E9%80%82%E9%85%8D.md) | 编译器架构、多后端（NVIDIA/AMD/Ascend）适配 |
-| 第 3 章 | [Triton Compiler Core Dialect 与 Pass Pipeline](High%20level%20Introduction%20of%20triton/chapter3.%20Triton-Compiler-Core-Dialect%E4%B8%8EPass-Pipeline.md) | Dialect 体系与 Pass Pipeline 设计 |
+| 第 1 章 | [Triton Kernel 全流程揭秘](High%20level%20Introduction%20of%20triton/chapter1.%20Triton-Kernel-全流程揭秘-从编译到运行.md) | kernel 全生命周期：从 Python DSL 到 GPU 可执行文件 |
+| 第 2 章 | [Triton 编译器架构全景与多后端适配](High%20level%20Introduction%20of%20triton/chapter2.%20Triton-编译器架构全景与多后端适配.md) | 编译器架构、多后端（NVIDIA/AMD/Ascend）适配 |
+| 第 3 章 | [Triton Compiler Core Dialect 与 Pass Pipeline](High%20level%20Introduction%20of%20triton/chapter3.%20Triton-Compiler-Core-Dialect与Pass-Pipeline.md) | Dialect 体系与 Pass Pipeline 设计 |
 
 **适合**：刚接触 Triton，希望快速建立对 Triton 编译器"是什么、怎么运作"的整体认知。
 
@@ -64,9 +66,9 @@ triton_compiler_view_tutorial         第 1-15 章   【系统深度学习】
 
 | 想了解... | 直接读 |
 |-----------|--------|
-| Triton kernel 全生命周期（编译→运行） | [High level 第 1 章](High%20level%20Introduction%20of%20triton/chapter1.%20Triton-Kernel-%E5%85%A8%E6%B5%81%E7%A8%8B%E6%8F%AD%E7%A7%98-%E4%BB%8E%E7%BC%96%E8%AF%91%E5%88%B0%E8%BF%90%E8%A1%8C.md) |
-| Triton 编译器架构与多后端适配 | [High level 第 2 章](High%20level%20Introduction%20of%20triton/chapter2.%20Triton-%E7%BC%96%E8%AF%91%E5%99%A8%E6%9E%B6%E6%9E%84%E5%85%A8%E6%99%AF%E4%B8%8E%E5%A4%9A%E5%90%8E%E7%AB%AF%E9%80%82%E9%85%8D.md) |
-| Dialect 与 Pass Pipeline 设计 | [High level 第 3 章](High%20level%20Introduction%20of%20triton/chapter3.%20Triton-Compiler-Core-Dialect%E4%B8%8EPass-Pipeline.md) |
+| Triton kernel 全生命周期（编译→运行） | [High level 第 1 章](High%20level%20Introduction%20of%20triton/chapter1.%20Triton-Kernel-全流程揭秘-从编译到运行.md) |
+| Triton 编译器架构与多后端适配 | [High level 第 2 章](High%20level%20Introduction%20of%20triton/chapter2.%20Triton-编译器架构全景与多后端适配.md) |
+| Dialect 与 Pass Pipeline 设计 | [High level 第 3 章](High%20level%20Introduction%20of%20triton/chapter3.%20Triton-Compiler-Core-Dialect与Pass-Pipeline.md) |
 | 系统性编译器理论学习（15 章全栈） | [triton_compiler_view_tutorial/](triton_compiler_view_tutorial/README.md) |
 
 ## 与 Inductor / MLIR 教程的关系

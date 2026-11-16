@@ -1,5 +1,7 @@
 # 预训练革命：目标、架构、配方与规模
 
+[← AI Infra 一本通](../../README.md) · [模型系列](../README.md) · [上一册：Book1](../book1-transformer-original/README.md) · [下一册：Book3](../book3-modern-open-source-skeleton/README.md)
+
 以 Transformer 为基础，理解预训练如何改变监督来源、可见信息、任务接口和训练预算。先阅读导览，了解全册安排，再依次学习模型机制、数学推导与 GPT-2 实践。
 
 ## 目录

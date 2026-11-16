@@ -1,5 +1,7 @@
 # vLLM V1 架构剖析：全景、协作与设计原则
 
+[← AI Infra 一本通](../../README.md) · [推理与 vLLM 系列](../README.md) · [上一册：Book6](../book6-inference-systems-intro/README.md) · [下一册：Book8](../book8-vllm-v1-source-code/README.md)
+
 > 继续阅读：[Book8《vLLM V1 源码剖析：从对象协作到运行现场》](../book8-vllm-v1-source-code/README.md)。它承接本书全景，逐层展开对象关系、调用路径、关键源码与真实数据，共28章；Ascend作为补充实现。
 
 读者只需具备模型架构基础和 Book6 的推理理论知识。本书帮助读者解释 vLLM 的整体组成、组件协作与设计取舍，并判断一段源码在系统中的位置。
