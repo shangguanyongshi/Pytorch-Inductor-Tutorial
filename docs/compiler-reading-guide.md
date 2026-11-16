@@ -29,7 +29,7 @@
 
 ```
 compilers/
-├── README.md                            # 本文件
+├── README.md                            # AI 编译器系列首页
 │
 ├── Inductor Introduction/               # Inductor 编译器教程
 │   ├── README.md                        # Inductor 教程导航
@@ -60,9 +60,7 @@ compilers/
 │
 └── code/
     └── src/
-        ├── data_flow_panorama.py        # 数据流加工全景演示脚本
-        ├── torch_compile_debug/         # torch.compile 调试输出
-        └── phase1/                      # Phase 1 相关代码
+        └── data_flow_panorama.py        # 数据流加工全景演示脚本
 ```
 
 ---
